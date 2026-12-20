@@ -2,19 +2,18 @@
 
 **Source:** *To the Stars* by Hieronym — Chapter 3 (*Mami Watches a Movie, Part One*) & Chapter 4 (*Mami Watches a Movie, Part Two*)
 
-**Production Notes:** Reconciled master storyboard incorporating the locked disguise bible, pre-movie lobby entry (Cut 01B), the MSY Formation Meeting insert (Cuts 20A–20D), the deduplicated *Emergency Full Session* assembly sequence (Cuts MSY-01–MSY-12), the strictly chronological Chapter 4 ambush and counterattack (Cuts A-01–A-08 & 21–25), and the expanded Acropolis Hotel, fracture, and *Machina* epilogue cuts.
-
 ## Production Spec & Visual Language
 
 * **Aspect Ratio:** **16:9** for Mami's real-world / framing scenes; **2.39:1** (letterboxed / 360° wrap) for the *Seven Muses Technologies* holographic film.  
+* **STYLE:** Madoka Magica TV series visual grammar—Ume Aoki cel-shaded characters, textured watercolor-gouache backgrounds, off-center Shaft composition, subtle analog film grain, sharp prismatic glints
 * **Color & Lighting Motifs:** Cool cyan/amber surveillance and holoemitter glints in the real world; stark chiaroscuro, volumetric light shafts, and corrupted obsidian/violet fractures inside the biopic.  
 * **Audio Layering:** Diegetic room/implant sound (telepathy hums, breathing, theater murmurs) separated from Mami's internal / V.O. commentary.
 
-## Canonical Disguise Bible (Locked)
+## Voice Direction
 
-* **Hair & Gem:** Twin drills dropped into relaxed, loose hair; Soul Gem transformed into a non-standard bracelet.  
-* **Emitters:** Miniature holoemitter on the cheek (shifting face to local lookalike "Chito Hiroko") and one on the finger concealing the flower mark.  
-* **Wardrobe:** Stylish yet nondescript blouse and skirt; personal transport dismissed in favor of a civilian-standard model.
+* **Mami Tomoe:** Refined young-adult female voice in a warm mid register, gracious, poised, and encouraging. Measured, articulate pacing with soft upward lifts at the ends of invitations and gentle downward resolves on reassurance. Clear enunciation, natural warmth, subtle vulnerability underneath without breaking composure.  
+* **Akemi Homura:** Young-adult female voice in a low-to-mid register, cool, composed, and understated. Measured, even pacing with dry clarity and tight emotional control—distant and authoritative without shouting. Subtle exhaustion beneath the calm; crisp consonants, natural micro-pauses before key clauses, no melodrama or upbeat inflection.
+* **Kyouko Sakura:** Young-adult female voice in a mid-to-low register with a slight rasp, blunt, energetic, and unapologetic. Punchy cadence with clipped emphasis on challenges and slang, natural mid-sentence shifts in volume, and zero tea-room polish—guarded toughness with a raw, human undercurrent.
 
 ---
 
@@ -22,30 +21,30 @@
 
 ### Cut A01 \| 16:9 \| MCU — Secluded Transit Alcove \| 4.5s
 
-* **Visual:** After dismissing her personal transport in a secluded area, real **Mami** lets her twin drills drop into a relaxed, loose conformation, transforms her Soul Gem into a non-standard bracelet, and presses miniature holoemitters onto her cheek and fingernail to conceal the flower mark, wearing her stylish yet nondescript blouse and skirt.  
+* **Visual:** After dismissing her personal transport in a secluded area, real **Mami** lets her twin drills drop into a relaxed, loose conformation, transforms her Soul Gem into a non-standard bracelet, and presses miniature holoemitters onto her cheek and conceal the flower mark middle fingernail, wearing her stylish yet nondescript blouse and skirt.  
 * **Camera:** Slow push-in from waist to hand/cheek; rack focus to the faint emitter shimmer.  
 * **Audio/SFX:** Fabric rustle; soft electronic chime as emitters seat; distant traffic.  
 * **Dialogue / V.O.:** Mami (V.O., dry): *"Trivial enough—except for the cameras."*
 
 ### Cut A02 \| 16:9 \| MS — Ext. Holo-Theater Entrance \| 5.0s
 
-* **Visual:** Stepping out of the chilly night into the bright lobby, Mami's cheek emitter shifts her face into a local lookalike ("Chito Hiroko"). She checks her chronometer (**18:30**) and frowns as well-dressed couples pass her plain blouse and skirt.  
+* **Visual:** Stepping out of the chilly night into the bright theatre  lobby, Mami's cheek emitter shifts her face into a local lookalike ("Chito Hiroko"). She checks her chronometer (**18:30**) and frowns as well-dressed couples pass her plain blouse and skirt.  
 * **Camera:** Lateral dolly matching her stride; brief hold on the wristwatch readout.  
 * **Audio/SFX:** Crisp night breeze cutting to warm atrium chatter; footsteps.  
-* **Dialogue / V.O.:** Mami (V.O.): *"Once you manipulate your own body, you forget the cold—until you worry you look underdressed."*
 
 ### Cut A03 \| 16:9 → 2.39:1 \| Wide Tracking (OTS) — Main Atrium \| 5.5s
 
-* **Visual:** Mami pauses before towering holostatues: Low-angle pan up from the bustling lobby floor to colossal, glowing holo-statues—**Holo-Homura** drawing a purple-flaming bow directly toward the viewer, flanked by Kyouko, Mami, and Yuma beneath a misty young girl's silhouette.&nbsp;  
+* **Visual:** Mami stopped to admire the giant posed holostatues in the main atrium: Low-angle pan up from the bustling lobby floor to colossal, glowing holo-statues—**Holo-Homura** drawing a purple-flaming bow directly toward the viewer, flanked by Kyouko, Mami, and Yuma beneath a misty young girl's silhouette.  
 * **Camera:** Arcing OTS pan that locks the bow reticle onto lens center.  
 * **Audio/SFX:** Low synth hum; lobby murmur; subtle UI ping.  
-* **Dialogue / V.O.:** Mami (V.O., amused): *"Retouched as usual. I don't recall either of them having chests quite that large."*
+* **Dialogue / V.O.:** Mami (V.O., amused): *"I don't recall either of them having chests quite that large."*
 
 ### Cut A04 \| 16:9 \| MS — Holo-Theater Concession Circle & Room Entry \| 5.0s
 
 * **Visual:** Across from a cropped-haired woman (\~27) at the circular concession area, 19-year-old **Nodame Riko** steps up and invites "Chito-san" into her group's viewing room; Mami's nomenclator identifies *Nodame Riko*, the cropped-haired woman disappears into the crowd, and the door seals at full quota.  
 * **Camera:** Gentle two-shot pivot into a tracking entry through the sliding door.  
 * **Audio/SFX:** Lobby hum; friendly greeting; soft door seal.
+* **Dialogue:** Riko: *""Hey, want to join us, Chito‐san? We have a slot empty in our room."* Mami nodded. "Sure—"
 
 ### Cut A05 \| 2.39:1 \| 360° POV Morph — Holo-Room \| 5.0s
 
@@ -55,43 +54,38 @@
 
 ### Cut A06 \| 2.39:1 \| Shaky Eye-Level POV — Rainy Alley \| 6.0s
 
-* **Visual:** Cracked asphalt in pouring rain; POV glances back at rundown houses, then down at swaddled infant **Homura** in a basket, thumb in mouth, left on the steps of a bright stained-glass church in Tokyo under a propped umbrella.  
+* **Visual:** Gekidan Inu Curry-inspired theatrical projection aesthetic. Cracked asphalt in pouring rain; POV glances back at rundown houses, then down at swaddled infant **Homura** in a basket, thumb in mouth, left on the steps of a bright stained-glass church in Tokyo under a propped umbrella.  
 * **Camera:** Handheld bobbing sprint; tilt down to basket; slow tilt up as the woman flees weeping.  
 * **Audio/SFX:** Heavy panting, rhythmic splashes, raindrops on umbrella ribs, creaking wooden door.  
 * **Dialogue / V.O.:** Woman (O.S., choked): *"I'm sorry."*
 
-### Cut A07 \| 2.39:1 \| Dynamic Tracking — Opening Flythrough \| 6.0s
+### Cut A07 \| 2.39:1 \| Match-Cut Montage — Convent, Hospital & School \| 6.5s
 
-* **Visual:** Mist-dissolving montage through pitch darkness—a Soul Gem, a demon preparing to attack, Homura diving on white wings, Kyouko and Mami following, Yuma crying, Homura at a podium, and Homura stooping with black wings into panicking alien armor.  
-* **Camera:** Sweeping forward flight through layered volumetric mist.  
-* **Audio/SFX:** Sweeping brass and percussion; echoing wind.
-
-### Cut A08 \| 2.39:1 \| Match-Cut Montage — Convent, Hospital & School \| 6.5s
-
-* **Visual:** Braided young Homura prays under strict nuns, collapses during a game of tag, endures surgeries, hurls away her leather Bible, declines to stay at the Catholic school upon discharge, and freezes at math and PE in her new school.  
+* **Visual:** Gekidan Inu Curry-inspired theatrical projection aesthetic. Braided young Homura prays under strict nuns, collapses during a game of tag, endures surgeries, hurls away her leather Bible, declines to stay at the Catholic school upon discharge, and freezes at math and PE in her new school.  
 * **Camera:** Snap zooms and whip-pans punctuated by chalk, monitor, and whistle hits.  
 * **Audio/SFX:** Chalk screech, monitor beeps, bell chime, ragged breathing.
 
-### Cut A09 \| 2.39:1 \| Reverse OTS — Schoolyard Shadows \| 6.0s
+### Cut A08 \| 2.39:1 \| Reverse OTS — Schoolyard Shadows \| 6.0s
 
 * **Visual:** Virtual **Mami** leans near a shadowed concrete railing/column beside an overly-busty **Movie Kyouko** (historically inaccurate—the real school was all glass). Below them under a tree, **Movie Homura** pants in exhaustion.  
 * **Camera:** Static deep-focus composition; subtle push toward Homura's silhouette.  
 * **Audio/SFX:** Courtyard wind; telepathic chime.  
-* **Dialogue / V.O.:** Virtual **Mami** "Besides, we need a third. It would make our lives easier, and she looks like a nice girl."
+* **Dialogue / V.O.:** **Kyouko** "She doesn't look like much, honestly." Virtual **Mami** "Besides, we need a third. It would make our lives easier, and she looks like a nice girl."
 
-### Cut A10 \| 2.39:1 \| Rapid Cuts — First Battles & Confessional \| 5.0s
+### Cut A09 \| 2.39:1 \| Rapid Cuts — First Battles & Confessional \| 5.0s
 
-* **Visual:** Dramatized early WRAITH battles. Virtual **Mami** and **Movie Kyouko** drop in slow motion—capes billowing, golden ribbons gleaming—while **Movie Homura** watches in awe.&nbsp;  
+* **Visual:** Dramatized early WRAITH battles. Virtual **Mami** and **Movie Kyouko** drop in slow motion—capes billowing, golden ribbons gleaming—while **Movie Homura** watches in awe.  
 * **Camera:** Kinetic combat whip-cuts settling into a quiet medium close-up.  
 * **Audio/SFX:** Gunfire, miasma crackle, subdued interior room tone.
 
-### Cut A11 \| 2.39:1 \| Low-Angle Action → Hand Insert — Bridge & Contract \| 6.5s
+### Cut A10 \| 2.39:1 \| Low-Angle Action → Hand Insert — Bridge & Contract \| 6.5s
 
-* **Visual:** After a misty Goddess apparition rescues Homura on a bridge, virtual Mami fires *Tiro Finale* into demon ranks; cut to Homura's POV as a Soul Gem ring forms on her finger and Kyubey gives a censored explanation of its power. Real Mami's hand jerks toward her mouth before freezing as Riko's neighbor checks on her.  
+* **Visual:** After a misty Goddess apparition rescues Homura on a bridge, ; cut to Homura's POV as a Soul Gem ring forms on her finger and Kyubey gives a censored explanation of its power. Real Mami's hand jerks toward her mouth before freezing as Riko's neighbor checks on her.  
 * **Camera:** Crash zoom on cannon flare; match-cut macro to ring light.  
-* **Audio/SFX:** Cannon boom; audience shouts of *"Tiro Finale\!"*; neighbor (O.S.): *"Is something wrong, Chito-san?"*
+* **Audio/SFX:** Cannon boom; audience shouts of *"Tiro Finale\!"*; 
+* **Dialogue / V.O.:** **Homura** "I wish… to become strong enough to protect the world she left behind. To stand guard over humanity, no matter how long it takes."
 
-### Cut A12 \| 2.39:1 \| Time-Freeze POV — Sayaka's Dissolution \| 6.5s
+### Cut A11 \| 2.39:1 \| Time-Freeze POV — Sayaka's Dissolution \| 6.5s
 
 * **Visual:** Sayaka's body dissolves; Mami, Kyouko, and miasma freeze in a hazy shroud. Sayaka's soul smiles as the misty Goddess appears behind her, touches Homura's forehead to trigger a kaleidoscope of past-life flashes, and leaves a red ribbon in Homura's hand.  
 * **Camera:** Slow dolly-in through suspended particles; hard fade to black.  
@@ -132,7 +126,8 @@
 * **Visual:** Outlying representatives nod as **Homura** places printed charter sheets on the coffee table and cropped-haired **Takara** thumbs through the pages.  
 * **Camera:** Slight pan across nodding delegates.  
 * **Audio/SFX:** Paper rustle.  
-* **Dialogue / V.O.:** Takara: *"Mahou Shoujo Youkai—what a bland name."* / Homura: *"It's functional."*
+* **Dialogue / V.O.:** Takara: *"Mahou Shoujo Youkai—what a bland name."* / Homura: *"It's functional."* Kuroi "I'll sign, and I think my group would agree."
+
 
 ### Cut B06 \| 2.39:1 \| CU Insert — Signing & MSY Growth Montage \| 5.0s
 
