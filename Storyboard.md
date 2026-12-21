@@ -28,7 +28,7 @@
 
 ### Cut A02 \| 16:9 \| MS — Ext. Holo-Theater Entrance \| 5.0s
 
-* **Visual:** Stepping out of the chilly night into the bright theatre  lobby, Mami's cheek emitter shifts her face into a local lookalike ("Chito Hiroko"). She checks her chronometer (**18:30**) and frowns as well-dressed couples pass her plain blouse and skirt.  
+* **Visual:** Stepping out of the chilly night into the bright theatre  lobby, Mami's cheek emitter shifts her face and hair color into a local lookalike ("Chito Hiroko"). She checks her chronometer (**18:30**) and frowns as well-dressed couples pass her plain blouse and skirt.  
 * **Camera:** Lateral dolly matching her stride; brief hold on the wristwatch readout.  
 * **Audio/SFX:** Crisp night breeze cutting to warm atrium chatter; footsteps.  
 
@@ -337,5 +337,3 @@
 | **MSY Assembly** | MSY-01–MSY-12 | 2.39:1 | Yuma, move, **20A–20D** MSY charter, Aurora/Atlas (**20E**), *Emergency Full Session* speech & Amelia cutaway (**MSY-08**) |
 | **Surprise Attack & Climax** | C01-C13 | 2.39:1 | Drop-pods, silo wait, *"Now\!"* reversal, rally, sector collapse, relay, farmland, fall, *Reflect* |
 | **Suite, Fracture & Epilogue** | C14 | 2.39:1 → 16:9 | Acropolis debate, resignation/twin ribbon/vanish, credits/fracture, *Machina* & François epilogue |
-
-&nbsp;
