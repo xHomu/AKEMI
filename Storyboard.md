@@ -5,7 +5,7 @@
 ## Production Spec & Visual Language
 
 * **Aspect Ratio:** **16:9** for Mami's real-world / framing scenes; **2.39:1** (letterboxed / 360° wrap) for the *Seven Muses Technologies* holographic film.  
-* **STYLE:** Madoka Magica TV series visual grammar—Ume Aoki cel-shaded characters, textured watercolor-gouache backgrounds, off-center Shaft composition, subtle analog film grain, sharp prismatic glints
+* **STYLE:** Madoka Magica TV series visual grammar—Ume Aoki cel-shaded characters, textured watercolor-gouache backgrounds, off-center Shaft composition, subtle analog film grain, sharp prismatic glints, no soft AI bloom or painterly blending.
 * **Color & Lighting Motifs:** Cool cyan/amber surveillance and holoemitter glints in the real world; stark chiaroscuro, volumetric light shafts, and corrupted obsidian/violet fractures inside the biopic.  
 * **Audio Layering:** Diegetic room/implant sound (telepathy hums, breathing, theater murmurs) separated from Mami's internal / V.O. commentary.
 
@@ -24,13 +24,13 @@
 * **Visual:** After dismissing her personal transport in a secluded area, real **Mami** lets her twin drills drop into a relaxed, loose conformation, transforms her Soul Gem into a non-standard bracelet, and presses miniature holoemitters onto her cheek and conceal the flower mark middle fingernail, wearing her stylish yet nondescript blouse and skirt.  
 * **Camera:** Slow push-in from waist to hand/cheek; rack focus to the faint emitter shimmer.  
 * **Audio/SFX:** Fabric rustle; soft electronic chime as emitters seat; distant traffic.  
-* **Dialogue / V.O.:** Mami (V.O., dry): *"Trivial enough—except for the cameras."*
 
 ### Cut A02 \| 16:9 \| MS — Ext. Holo-Theater Entrance \| 5.0s
 
 * **Visual:** Stepping out of the chilly night into the bright theatre  lobby, Mami's cheek emitter shifts her face and hair color into a local lookalike ("Chito Hiroko"). She checks her chronometer (**18:30**) and frowns as well-dressed couples pass her plain blouse and skirt.  
 * **Camera:** Lateral dolly matching her stride; brief hold on the wristwatch readout.  
 * **Audio/SFX:** Crisp night breeze cutting to warm atrium chatter; footsteps.  
+* **Dialogue / V.O.:** Mami (V.O., thought): *"Chito Hiroko, huh? This disguise will suffice."*
 
 ### Cut A03 \| 16:9 → 2.39:1 \| Wide Tracking (OTS) — Main Atrium \| 5.5s
 
@@ -57,7 +57,7 @@
 * **Visual:** Gekidan Inu Curry-inspired theatrical projection aesthetic. Cracked asphalt in pouring rain; POV glances back at rundown houses, then down at swaddled infant **Homura** in a basket, thumb in mouth, left on the steps of a bright stained-glass church in Tokyo under a propped umbrella.  
 * **Camera:** Handheld bobbing sprint; tilt down to basket; slow tilt up as the woman flees weeping.  
 * **Audio/SFX:** Heavy panting, rhythmic splashes, raindrops on umbrella ribs, creaking wooden door.  
-* **Dialogue / V.O.:** Woman (O.S., choked): *"I'm sorry."*
+* **Dialogue / V.O.:** Woman (O.S., choked): *"I'm sorry, Akemi... Homura."*
 
 ### Cut A07 \| 2.39:1 \| Match-Cut Montage — Convent, Hospital & School \| 6.5s
 
