@@ -97,10 +97,10 @@
 
 ### Cut B01 \| 2.39:1 \| Low-Angle Confrontation — Yuma's Recruitment \| 5.5s
 
-* **Visual:** Young Yuma steps off a bus. Facing Movie Mami, Kyouko, and a sympathetic Homura, hesitates before slips off her ring and hand to Mami.
+* **Visual:** Young Yuma steps off a bus. Facing Movie Mami, guarded Kyouko, and a sympathetic Homura, she hesitates before slips off her ring and hand it to Mami.
 * **Camera:** Low-angle tension framing shifting to a wide departure pull.  
-* **Audio/SFX:** Bus brakes; spear scrape; quiet ring chime.
-* **Dialogue:** Yuma: I have no where else to go. Mami: Trust me, then.
+* **Audio/SFX:** Bus brakes; Heavy breath; ragged sobs;
+* **Dialogue:** Yuma: They're all dead! I have no where else to go. Mami: Trust me, then.
 
 ### Cut B02 \| 2.39:1 \| Split/Match Cuts — Apartment Move & Strain \| 6.0s
 
