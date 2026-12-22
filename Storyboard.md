@@ -74,7 +74,7 @@
 
 ### Cut A09 \| 2.39:1 \| Rapid Cuts — First Battles & Confessional \| 5.0s
 
-* **Visual:** Dramatized early WRAITH battles. Virtual **Mami** and **Movie Kyouko** drop in slow motion—capes billowing, golden ribbons gleaming—while **Movie Homura** watches in awe.  
+* **Visual:** Dramatized early WRAITH battles. Virtual **Mami** and **Movie Kyouko** drop in slow motion—while **Movie Homura** watches in awe.  
 * **Camera:** Kinetic combat whip-cuts settling into a quiet medium close-up.  
 * **Audio/SFX:** Gunfire, miasma crackle, subdued interior room tone.
 
@@ -97,9 +97,10 @@
 
 ### Cut B01 \| 2.39:1 \| Low-Angle Confrontation — Yuma's Recruitment \| 5.5s
 
-* **Visual:** Young Yuma steps off a bus onto apartment stairs; facing an inaccurate recreation of Mami's housing complex where **Movie Kyouko** confronts her on the stairs. Yuma looks around bewildered while Movie Mami, Kyouko, and a sympathetic Homura meet her with solemn nods as Yuma slips off her ring.  
+* **Visual:** Young Yuma steps off a bus. Facing Movie Mami, Kyouko, and a sympathetic Homura, hesitates before slips off her ring and hand to Mami.
 * **Camera:** Low-angle tension framing shifting to a wide departure pull.  
 * **Audio/SFX:** Bus brakes; spear scrape; quiet ring chime.
+* **Dialogue:** Yuma: I have no where else to go. Mami: Trust me, then.
 
 ### Cut B02 \| 2.39:1 \| Split/Match Cuts — Apartment Move & Strain \| 6.0s
 
