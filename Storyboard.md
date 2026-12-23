@@ -152,7 +152,7 @@
 * **Visual:** *"Mahou Shoujo Youkai: Emergency Full Session"* flickers and clears as the camera cranes back across an impossible VR amphitheater packed with magical girl avatars, each rendered as if occupying the best seat.  
 * **Camera:** Slow crane-out and slight tilt down toward the central stage.  
 * **Audio/SFX:** Soft holographic lattice hum; low expectant murmur; crisp title chime.
-* **Dialogue:** Homura (V/O): [beat: hushed_command] Fellow magical girls.
+* **Dialogue:** Homura: [beat: hushed_command] Fellow magical girls.
 
 
 ### Cut MSY02 \| 2.39:1 \| Low-Angle Hero MS — Opening Address \| 4.5s
@@ -173,7 +173,7 @@
 * **Visual:** Spotlight snaps to a teary-eyed avatar from Zambia and flashes a **500 MSY dead** tally across the perimeter rail.  
 * **Camera:** Rack focus from Homura's eyes to the spotlighted avatar.  
 * **Audio/SFX:** Ragged breath; distant hollow chime.
-* **Dialogue:** Homura (V/O): [beat: quiet_weight] [pause: 0.35s] Some of us had family on those planets. [pause: 0.4s] Some of us had friends. [pause: 0.55s] Five hundred of us personally died on those worlds. [sfx: hollow_chime]  
+* **Dialogue:** Homura: [Voiceover] [beat: quiet_weight] [pause: 0.35s] Some of us had family on those planets. [pause: 0.4s] Some of us had friends. [pause: 0.55s] Five hundred of us personally died on those worlds. [sfx: hollow_chime]  
 
 
 ### Cut MSY05 \| 2.39:1 \| ECU / Whip-Pan — Tech Disparity & Military Critique \| 6.5s
@@ -203,7 +203,7 @@
 * **Visual:** Spotlight shifts to **Amelia Giovanni** packed elbow-to-elbow inside a crowded refugee escape pod among praying evacuees, fingers tightening around her Soul Gem ring.  
 * **Camera:** Claustrophobic handheld push-in to the ring and her anxious eyes.  
 * **Audio/SFX:** Hull groan; muffled prayers.  
-* **Dialogue / V.O.:** Homura (V/O): [beat: clinical_briefing] [sfx: orbit_lock_chime] Epsilon Eridani. [pause: 0.2s] New Athens. [pause: 0.2s] In one week.  [pause: 0.55s] We were lucky that one of our mind-readers [pause: 0.2s] was able to discern this information. [sfx: star_chart_ping]
+* **Dialogue / V.O.:** Homura (V.O.): [Voiceover] [beat: clinical_briefing] [sfx: orbit_lock_chime] Epsilon Eridani. [pause: 0.2s] New Athens. [pause: 0.2s] In one week.  [pause: 0.55s] We were lucky that one of our mind-readers [pause: 0.2s] was able to discern this information. [sfx: star_chart_ping]
 
 ### Cut MSY09 \| 2.39:1 \| Tactical Push — Mind-Reader Intel & New Athens \| 5.5s
 
@@ -217,7 +217,7 @@
 * **Visual:** Clean HUD cards display **100,000,000** civilians, **\~1,000,000** enemy troops, and **\~200** ships alongside MSY fleet-chartering routes.  
 * **Camera:** Static, weighty MS with subtle breathing drift.  
 * **Audio/SFX:** Quiet room tone; solemn brass undertone.
-* **Dialogue:** Homura: [beat: firm_command] [sfx: charter_manifest_ping] As mentioned, [pause: 0.25s] I will go there personally, [pause: 0.25s] along with anyone who wishes to go. [pause: 0.45s] The MSY will charter every ship possible [pause: 0.25s] and carry as many volunteers there as possible, [pause: 0.35s] secrecy be damned.
+* **Dialogue:** Homura: [beat: firm_command] [sfx: charter_manifest_ping] I will go there personally, [pause: 0.25s] along with anyone who wishes to go. [pause: 0.45s] The MSY will charter every ship possible, secrecy be damned, and carry as many volunteers there as possible.
 
 
 ### Cut MSY11 \| 2.39:1 \| Tight MS — Volunteer Cap & Family Rule \| 5.5s
@@ -225,14 +225,14 @@
 * **Visual:** Priority badges highlight orbital and space-combat avatars toward the **\~100,000** volunteer target; a stark red bar dims icons linked to close family ties.  
 * **Camera:** Tight medium shot.  
 * **Audio/SFX:** Crisp UI lock ticks.
-* **Dialogue:** Homura (V/O): [beat: sober_math] [sfx: projection_tally_ping] Our logistics can send about one hundred thousand. [pause: 0.45s] Only three percent of our membership. I wish we could send more. [sfx: roster_lock_hum]
+* **Dialogue:** Homura (V.O.): [Voiceover] [beat: sober_math] [sfx: projection_tally_ping] Our logistics can send about one hundred thousand.  Just three percent of us. [pause: 0.45s] I wish we could send more. [sfx: roster_lock_hum]
 
 ### Cut MSY12 \| 2.39:1 \| Hold → Blackout — Resolve \| 4.0s
 
 * **Visual:** Homura holds a single decisive nod as affirmations swell across the theater, then hard-cuts to black—dissolving cleanly into the New Athens drop-pod opening (Cut A-01).  
 * **Camera:** Micro-push to close-up, then exposure crush to black.  
 * **Audio/SFX:** Rising chorus peaking into applause and blackout.  
-* **Dialogue / V.O.:** Homura: [beat: quiet_pride_finality] I don't want anyone going [pause: 0.2s] who doesn't understand the risks involved.  [posture: chin_level_shoulders_settled] [breath: clean_unhurried_inhale]  Then, [pause: 0.45s] [delivery: crisp_consonants_settle_downward] let's do this. [hold: stillness_micro_beat] [sfx: applause_swell, hard_blackout]
+* **Dialogue / V.O.:** Homura: [beat: quiet_pride_finality] [posture: chin_level_shoulders_settled] [breath: clean_unhurried_inhale]  Then, [pause: 0.45s] [delivery: crisp_consonants_settle_downward] let's do this. [hold: stillness_micro_beat] [sfx: applause_swell, hard_blackout]
 
 ---
 
