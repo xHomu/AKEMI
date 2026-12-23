@@ -152,74 +152,87 @@
 * **Visual:** *"Mahou Shoujo Youkai: Emergency Full Session"* flickers and clears as the camera cranes back across an impossible VR amphitheater packed with magical girl avatars, each rendered as if occupying the best seat.  
 * **Camera:** Slow crane-out and slight tilt down toward the central stage.  
 * **Audio/SFX:** Soft holographic lattice hum; low expectant murmur; crisp title chime.
+* **Dialogue:** Homura (V/O): [beat: hushed_command] Fellow magical girls.
 
-### Cut MSY02 \| 2.39:1 \| Rapid Montage — Committee Debate & 96% Vote \| 4.0s
 
-* **Visual:** Three quick beats restore the politics skipped by the film: avatars seated around a virtual council table in quiet observation, a speaker materializing to argue, and a tally board locking at **96% approval** before match-dissolving into the MSY shooting-star crest.  
-* **Camera:** Snap-zooms and match-dissolves into the podium crest.  
-* **Audio/SFX:** UI lock pulse; muted deliberative tones cutting cleanly to stage ambiance.
-
-### Cut MSY03 \| 2.39:1 \| Low-Angle Hero MS — Opening Address \| 4.5s
+### Cut MSY02 \| 2.39:1 \| Low-Angle Hero MS — Opening Address \| 4.5s
 
 * **Visual:** **Homura** steps up to the podium and raises one arm as the virtual hall falls silent.  
 * **Camera:** Slow push-in from waist to chest, emphasizing composed authority.  
-* **Dialogue / V.O.:** Homura: *"Fellow magical girls\!"*
+* **Dialogue:** Homura: [beat: hushed_command] [pause: 0.8s] I don't need to explain why we are all here. [pause: 0.35s] We have all read reports, [pause: 0.2s] seen the videos, [pause: 0.3s] heard the sorrow. [sfx: hall_hush]
 
-### Cut MSY04 \| 2.39:1 \| Medium Push — Shared Grief & Toll \| 5.0s
+### Cut MSY03 \| 2.39:1 \| Medium Push — Shared Grief & Toll \| 5.0s
 
 * **Visual:** Homura holds eye contact with the tiers; ghosted readouts layer beside her—**Aurora (5,000,000 dead)** and **Atlas (6,000,000 dead)**—before her head bows for a beat.  
 * **Camera:** Steady medium push-in.  
 * **Audio/SFX:** Somber low strings; faint implant-routed echo.
+* **Dialogue:** Homura: [beat: grief] I don't need to tell you about the five million who died on Aurora, [pause: 0.35s] or the six million who died on Atlas. [pause: 0.6s] Some of us— [sfx: casualty_hud_ghost]
 
-### Cut MSY05 \| 2.39:1 \| Match-Cut Reaction — Zambia & Casualty Overlay \| 4.5s
+### Cut MSY04 \| 2.39:1 \| Match-Cut Reaction — Zambia & Casualty Overlay \| 4.5s
 
 * **Visual:** Spotlight snaps to a teary-eyed avatar from Zambia and flashes a **500 MSY dead** tally across the perimeter rail.  
 * **Camera:** Rack focus from Homura's eyes to the spotlighted avatar.  
 * **Audio/SFX:** Ragged breath; distant hollow chime.
+* **Dialogue:** Homura (V/O): [beat: quiet_weight] [pause: 0.35s] Some of us had family on those planets. [pause: 0.4s] Some of us had friends. [pause: 0.55s] Five hundred of us personally died on those worlds. [sfx: hollow_chime]  
 
-### Cut MSY06 \| 2.39:1 \| ECU / Whip-Pan — Tech Disparity & Military Critique \| 6.5s
 
-* **Visual:** Homura strikes the podium; hard cut to tactical overlays pitting Earth's railguns and power-starved lasers against alien personal forcefields, stealth, drones, and superior ships as crowd murmurs harden into anger.  
+### Cut MSY05 \| 2.39:1 \| ECU / Whip-Pan — Tech Disparity & Military Critique \| 6.5s
+
+* **Visual:** Homura strikes the podium; Hard cut to tactical overlays pitting Earth's railguns and power-starved lasers against alien personal forcefields, stealth, drones, and superior ships as crowd murmurs harden into anger.  
 * **Camera:** Hard impact shake on the podium strike; whip-pan across tactical schematics.  
 * **Audio/SFX:** Heavy podium thud; rising crowd growl.
+* **Dialogue:** Homura: [beat: cold_indictment] [sfx: podium_fist_strike] [pause: 0.25s] These aliens—they massacre innocents, [pause: 0.2s] taunt us, [pause: 0.2s] and kill with impunity. And why not? Earth's military is a laughingstock!  
+
+### Cut MSY06 \| 2.39:1 \| Rapid Montage — Committee Debate & 96% Vote \| 4.0s
+
+* **Visual:** Three quick beats restore the politics skipped by the film: avatars seated around a virtual council table in quiet observation, a speaker materializing to argue, and a tally board locking at **96% approval** before match-dissolving into the MSY shooting-star crest.  
+* **Camera:** Snap-zooms and match-dissolves into the podium crest.  
+* **Audio/SFX:** UI lock pulse; muted deliberative tones cutting cleanly to stage ambiance.
+* **Dialogue:**: Homura (O/V): [beat: urgent_warning] If we let our pathetic military defend us, [pause: 0.2s] how long until the aliens come to your world? [pause: 0.25s] How long until they come to Earth? [sfx: crowd_murmur_swell]
+
 
 ### Cut MSY07 \| 2.39:1 \| Wide Orbit — Approval & Target Reveal \| 5.5s
 
 * **Visual:** As disapproval roars, Homura spreads her arms wide, noting the Incubators' sign-off; the hall drops to a knife-edge hush as **"Epsilon Eridani — In one week"** locks in stark type.  
 * **Camera:** 180° orbit around the podium, settling dead-center.  
 * **Audio/SFX:** Roaring disapproval peaking, then abrupt vacuum drop before the date callout.
+* **DIalogue:** Homura: [beat: resolve] [sfx: vote_seal_chime] We have voted. [pause: 0.3s] And the Incubators have approved it. [pause: 0.45s] We will not stand for this, [pause: 0.3s] even if it means sacrificing the comfortable lives [pause: 0.2s] we have known for so long.
 
 ### Cut MSY08 \| 2.39:1 \| POV Cutaway — Amelia Giovanni in Refugee Hold \| 4.5s
 
-* **Visual:** Spotlight shifts to **Amelia Giovanni** packed elbow-to-elbow inside a crowded refugee cargo hold among praying evacuees, fingers tightening around her Soul Gem ring.  
+* **Visual:** Spotlight shifts to **Amelia Giovanni** packed elbow-to-elbow inside a crowded refugee escape pod among praying evacuees, fingers tightening around her Soul Gem ring.  
 * **Camera:** Claustrophobic handheld push-in to the ring and her anxious eyes.  
 * **Audio/SFX:** Hull groan; muffled prayers.  
-* **Dialogue / V.O.:** Mami (V.O., silent note): *Amelia Giovanni.*
+* **Dialogue / V.O.:** Homura (V/O): [beat: clinical_briefing] [sfx: orbit_lock_chime] Epsilon Eridani. [pause: 0.2s] New Athens. [pause: 0.2s] In one week.  [pause: 0.55s] We were lucky that one of our mind-readers [pause: 0.2s] was able to discern this information. [sfx: star_chart_ping]
 
 ### Cut MSY09 \| 2.39:1 \| Tactical Push — Mind-Reader Intel & New Athens \| 5.5s
 
 * **Visual:** Back on stage, Homura flings her arm out as star-system vectors flare onto **New Athens** and MSY-planted simulation markers glow inside the human military's grid.  
 * **Camera:** Aggressive push-in to tight CU on Homura's eyes, then snap-cut to the cheering tidal wave.  
 * **Audio/SFX:** Overpowering stadium roar; subtle theater-seat rumble.
+* **Dialogue:** Homura: [beat: controlled_surge] [sfx: star_chart_push] We will go to New Athens, [pause: 0.3s] and we will paralyze this invasion of theirs in its track. [pause: 0.5s] We will swarm them on the ground, [pause: 0.2s] in the skies, [pause: 0.2s] and in space. [pause: 0.65s] They think they know war— [pause: 0.35s] but they don't know war like we do! [sfx: assembly_cheer_swell]
 
 ### Cut MSY10 \| 2.39:1 \| Medium-Wide — Force Projections & Chartering \| 5.5s
 
-* **Visual:** Clean HUD cards display **100,000,000** civilians, **\~1,000,000** ground troops, and **\~200** ships alongside MSY fleet-chartering routes.  
+* **Visual:** Clean HUD cards display **100,000,000** civilians, **\~1,000,000** enemy troops, and **\~200** ships alongside MSY fleet-chartering routes.  
 * **Camera:** Static, weighty MS with subtle breathing drift.  
 * **Audio/SFX:** Quiet room tone; solemn brass undertone.
+* **Dialogue:** Homura: [beat: firm_command] [sfx: charter_manifest_ping] As mentioned, [pause: 0.25s] I will go there personally, [pause: 0.25s] along with anyone who wishes to go. [pause: 0.45s] The MSY will charter every ship possible [pause: 0.25s] and carry as many volunteers there as possible, [pause: 0.35s] secrecy be damned.
+
 
 ### Cut MSY11 \| 2.39:1 \| Tight MS — Volunteer Cap & Family Rule \| 5.5s
 
 * **Visual:** Priority badges highlight orbital and space-combat avatars toward the **\~100,000** volunteer target; a stark red bar dims icons linked to close family ties.  
 * **Camera:** Tight medium shot.  
 * **Audio/SFX:** Crisp UI lock ticks.
+* **Dialogue:** Homura (V/O): [beat: sober_math] [sfx: projection_tally_ping] Our projections indicate we will end up being able to send about one hundred thousand. [pause: 0.45s] I wish we could send more. [pause: 0.5s] I don't want anyone going [pause: 0.2s] who doesn't understand the risks involved. [sfx: roster_lock_hum]
 
 ### Cut MSY12 \| 2.39:1 \| Hold → Blackout — Resolve \| 4.0s
 
 * **Visual:** Homura holds a single decisive nod as affirmations swell across the theater, then hard-cuts to black—dissolving cleanly into the New Athens drop-pod opening (Cut A-01).  
 * **Camera:** Micro-push to close-up, then exposure crush to black.  
 * **Audio/SFX:** Rising chorus peaking into applause and blackout.  
-* **Dialogue / V.O.:** Homura: *"Then let's do this."*
+* **Dialogue / V.O.:** Homura: [beat: quiet_pride_finality] [pause: 2s] Then let's do this. [sfx: applause_swell, hard_blackout]
 
 ---
 
