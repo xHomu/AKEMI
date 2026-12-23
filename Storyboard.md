@@ -225,14 +225,14 @@
 * **Visual:** Priority badges highlight orbital and space-combat avatars toward the **\~100,000** volunteer target; a stark red bar dims icons linked to close family ties.  
 * **Camera:** Tight medium shot.  
 * **Audio/SFX:** Crisp UI lock ticks.
-* **Dialogue:** Homura (V/O): [beat: sober_math] [sfx: projection_tally_ping] Our projections indicate we will end up being able to send about one hundred thousand. [pause: 0.45s] I wish we could send more. [pause: 0.5s] I don't want anyone going [pause: 0.2s] who doesn't understand the risks involved. [sfx: roster_lock_hum]
+* **Dialogue:** Homura (V/O): [beat: sober_math] [sfx: projection_tally_ping] Our logistics can send about one hundred thousand. [pause: 0.45s] Only three percent of our membership. I wish we could send more. [sfx: roster_lock_hum]
 
 ### Cut MSY12 \| 2.39:1 \| Hold → Blackout — Resolve \| 4.0s
 
 * **Visual:** Homura holds a single decisive nod as affirmations swell across the theater, then hard-cuts to black—dissolving cleanly into the New Athens drop-pod opening (Cut A-01).  
 * **Camera:** Micro-push to close-up, then exposure crush to black.  
 * **Audio/SFX:** Rising chorus peaking into applause and blackout.  
-* **Dialogue / V.O.:** Homura: [beat: quiet_pride_finality] [pause: 2s] Then let's do this. [sfx: applause_swell, hard_blackout]
+* **Dialogue / V.O.:** Homura: [beat: quiet_pride_finality] I don't want anyone going [pause: 0.2s] who doesn't understand the risks involved.  [posture: chin_level_shoulders_settled] [breath: clean_unhurried_inhale]  Then, [pause: 0.45s] [delivery: crisp_consonants_settle_downward] let's do this. [hold: stillness_micro_beat] [sfx: applause_swell, hard_blackout]
 
 ---
 
