@@ -100,7 +100,7 @@
 * **Visual:** Young Yuma steps off a bus. Facing Movie Mami, guarded Kyouko, and a sympathetic Homura, she hesitates before slips off her ring and hand it to Mami.
 * **Camera:** Low-angle tension framing shifting to a wide departure pull.  
 * **Audio/SFX:** Bus brakes; Heavy breath; ragged sobs;
-* **Dialogue:** Yuma: They're all dead! I have no where else to go. Mami: Trust me, then.
+* **Dialogue:** Yuma: Oriko, Kirika, They're all dead! I have no where else to go. Mami: Trust me then, Yuma.
 
 ### Cut B02 \| 2.39:1 \| Split/Match Cuts — Apartment Move & Strain \| 6.0s
 
