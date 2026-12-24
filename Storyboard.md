@@ -210,7 +210,7 @@
 * **Visual:** Back on stage, Homura flings her arm out as star-system vectors flare onto **New Athens** and MSY-planted simulation markers glow inside the human military's grid.  
 * **Camera:** Aggressive push-in to tight CU on Homura's eyes, then snap-cut to the cheering tidal wave.  
 * **Audio/SFX:** Overpowering stadium roar; subtle theater-seat rumble.
-* **Dialogue:** Homura: [beat: controlled_surge] [sfx: star_chart_push] We will go to New Athens, [pause: 0.3s] and we will paralyze this invasion of theirs in its track. [pause: 0.5s] We will swarm them on the ground, [pause: 0.2s] in the skies, [pause: 0.2s] and in space. [pause: 0.65s] They think they know war— [pause: 0.35s] but they don't know war like we do! [sfx: assembly_cheer_swell]
+* **Dialogue:** Homura: [beat: controlled_surge] [sfx: star_chart_push] We will go to New Athens, [pause: 0.3s] and we will paralyze this invasion of theirs in its track. [pause: 0.5s] We will swarm them on the ground, [pause: 0.2s] in the skies, [pause: 0.2s] and in space. [pause: 0.65s] They think they know war— [pause: 0.35s] but they don't know war like we do! [sfx: assembly_cheer_swell] [pause: 0.35s] [emphasis: heavy_stress_slowed_articulation, chest_resonance_unflinching_bite] but they don't know war like we do! [pause: 0.45s] [delivery: chest_resonance_unflinching_bite] We will seek vengeance [pause: 0.2s] until the blood of their soldiers [pause: 0.2s] stains the stars themselves! [hold: roar_swell_micro_beat] [sfx: assembly_cheer_swell, subtle_seat_rumble]
 
 ### Cut MSY10 \| 2.39:1 \| Medium-Wide — Force Projections & Chartering \| 5.5s
 
