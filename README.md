@@ -15,7 +15,8 @@ Most likely, high quality audio dubbing need to be complete as a seperate step. 
 
 * [Storyboard](https://share.gemini.google/JvdUFdqKgcQa)
 * [Act A](https://share.gemini.google/of84O0rA8C3s)
-* [Act B](https://share.gemini.google/d616oHI8fIrh)
+** [A2-A4](https://share.gemini.google/tbRuZdAdvWQV) [A5](https://share.gemini.google/fZ5dgFl9Di19) [A7B](https://share.gemini.google/0h5uMxPbqBF9) [A7D](https://share.gemini.google/NRaV21quGTxa)
+* [Act B](https://share.gemini.google/1wDumc2lgEg6)
+** [B2](https://share.gemini.google/NEL4uLT0lBdg)
 * [Act MSY](https://share.gemini.google/yHzBPvGJUAnC)
-* [Act C]
 
