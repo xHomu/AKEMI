@@ -1,6 +1,7 @@
 file 'A/A01.mp4'
 file 'A/A02.mp4'
 file 'A/A03.mp4'
+file 'A/A04.mp4'
 file 'A/A05.mp4'
 file 'A/A06.mp4'
 file 'A/A07.mp4'
