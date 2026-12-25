@@ -13,13 +13,9 @@ Most likely, high quality audio dubbing need to be complete as a seperate step. 
 
 ## Shared Gemini Chats
 
-* [Storyboard](https://share.gemini.google/IIfRHDcg2F37)
-* [Act A](https://share.gemini.google/8NgmfrKwSguO)
-* [Act B](https://share.gemini.google/fgHiGY9tJBoT)
-* [Act MSY](https://share.gemini.google/OWmZ3LAUX5qu)
+* [Storyboard](https://share.gemini.google/JvdUFdqKgcQa)
+* [Act A](https://share.gemini.google/of84O0rA8C3s)
+* [Act B](https://share.gemini.google/d616oHI8fIrh)
+* [Act MSY](https://share.gemini.google/yHzBPvGJUAnC)
 * [Act C]
 
-
-Settei 
-
-* [Ryouko](https://share.gemini.google/kcoRswAWynpV)
