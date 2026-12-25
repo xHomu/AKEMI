@@ -222,10 +222,10 @@
 
 ### Cut MSY11 \| 2.39:1 \| Tight MS — Volunteer Cap & Family Rule \| 5.5s
 
-* **Visual:** Priority badges highlight orbital and space-combat avatars toward the **\~100,000** volunteer target; a stark red bar dims icons linked to close family ties.  
+* **Visual:**  Priority badges highlight orbital and space-combat avatars toward the **\~100,000** volunteer target; a stark red bar dims icons linked to close family ties. Girl on the right remains completely silent with her lips firmly closed, watching the holographic roster with a disappointed expression and no jaw or mouth movement."
 * **Camera:** Tight medium shot.  
 * **Audio/SFX:** Crisp UI lock ticks.
-* **Dialogue:** Homura (V.O.): [Voiceover] [beat: sober_math] [sfx: projection_tally_ping] Our logistics can send about one hundred thousand.  Just three percent of us. [pause: 0.45s] I wish we could send more. [sfx: roster_lock_hum]
+* **Dialogue:** Homura (V.O.): [Voiceover] [beat: sober_math] [sfx: projection_tally_ping] Logistics estimates we can send about one hundred thousand.  Just three percent of us. [pause: 0.45s] I wish we could send more. [sfx: roster_lock_hum]
 
 ### Cut MSY12 \| 2.39:1 \| Hold → Blackout — Resolve \| 4.0s
 
