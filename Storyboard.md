@@ -83,7 +83,7 @@
 * **Visual:** After a misty Goddess apparition rescues Homura on a bridge, ; cut to Homura's POV as a Soul Gem ring forms on her finger and Kyubey gives a censored explanation of its power. Real Mami's hand jerks toward her mouth before freezing as Riko's neighbor checks on her.  
 * **Camera:** Crash zoom on cannon flare; match-cut macro to ring light.  
 * **Audio/SFX:** Cannon boom; audience shouts of *"Tiro Finale\!"*; 
-* **Dialogue / V.O.:** **Homura** "I wish… to become strong enough to protect the world she left behind. To stand guard over humanity, no matter how long it takes."
+* **Dialogue / V.O.:** **Homura** "I wish to protect this world that God has abandoned."
 
 ### Cut A11 \| 2.39:1 \| Time-Freeze POV — Sayaka's Dissolution \| 6.5s
 
