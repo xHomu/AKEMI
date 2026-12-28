@@ -19,7 +19,7 @@ Most likely, high quality audio dubbing need to be complete as a seperate step. 
 * [Act BR](https://share.gemini.google/EGukJ7hdicWw)
 ** [BR5](https://share.gemini.google/9liZ0zOWMilC)
 * [Act TR](https://share.gemini.google/fnYPLqqwkM95)
-* [Act B](https://share.gemini.google/1wDumc2lgEg6)
-** [B2](https://share.gemini.google/NEL4uLT0lBdg)
+* [Act B]()
+** [B1](https://share.gemini.google/9cWr6bwUhlgI) [B2](https://share.gemini.google/NEL4uLT0lBdg)
 * [Act MSY](https://share.gemini.google/yHzBPvGJUAnC)
 
