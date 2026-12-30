@@ -8,7 +8,6 @@ An airy mist-formed girl drifts in, briefly embraces braided Homura, and unravel
 
 
 
-
 2011 TV anime cel-shaded 2.39:1 widescreen eye-level 
  in the center firing an array of muskets towards an advancing mob of  on the right. Another group of  advances towards Mami from the left,  jumps over   using one of the muskets as a step towards the left to cover her flank.
 
