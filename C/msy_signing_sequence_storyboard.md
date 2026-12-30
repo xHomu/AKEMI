@@ -8,7 +8,7 @@
 ## 1. Locked Spatial Staging & Continuity Rules
 * **Set Layout (`2DK Danchi Apartment`):**
   * **Room 1 (6-Tatami Living Room, Left/Center):** Low wooden *chabudai* coffee table with the compact silver-blue tabletop projector puck at center. CRT TV on a small wooden stand near the left balcony sliding doors. Kyubey rests/curls along the right tatami border near the bedroom threshold.
-  * **Room 2 (4.5-Tatami Bedroom, Right):** Sliding *fusuma* doors fully open. **Kyouko Sakura** (red hoodie, denim shorts, black bow) and **Yuma Chitose** (green dress, red hair baubles) sit on tatami cushions playing cards and eating cookies, completely tuned out of the meeting.
+  * **Room 2 (4.5-Tatami Bedroom, Right):** Sliding *fusuma* doors fully open. **Kyouko Sakura** (red hoodie, denim shorts, black bow) and **Yuma Chitose** (green dress, red hair baubles) sit on tatami cushions playing cards and eating cookies, completely tuned out of the meeting through **C11**.
   * **Kitchen & Dining (Back-Center):** **Mami Tomoe** (cream cable-knit sweater, tan trousers, flower clip) prepares refreshments at the back counter and threads service around the living room table.
 * **Seated MSY Charter Signers (Around Coffee Table):**
   * **Kuroi Kana** (glasses, dark navy cardigan, bob hair) — University Area Group (front-left).
@@ -28,8 +28,16 @@
 | **C03** | **CAM A** (Wide Master) | Yen denomination pitch | **Left** (Balcony side) | Slicing & plating cake at kitchen counter | 3D orbiting Yen banknotes & coins |
 | **C04** | **CAM B** (Reverse Bedroom POV) | "Money?" + Kyouko thumbs-up | **Front** (Near-camera arc) | Staging plates & forks onto tray | Yen projection (seen from Room 2) |
 | **C05** | **CAM A** (Wide Master) | Job-obstacle slide & group nods | **Right** (Bedroom threshold) | First pass: sets initial cake plates at table | Spinning slide: *"Why a Magical Girl Can't Get a Job"* |
+| **C06** | **CAM F** (Low-Angle Across Table) | Tanaka's business read | **Right-Back** (Sweeping past) | Distributes remaining cake slices around table | Glowing projector puck + cake plates |
 | **C07** | **CAM A** (Wide Master) | "Delivery & Errands" pitch | **Back** (Kitchen threshold) | Clears cake box to counter; preps tea | Slide: *"Delivery & Errands"* + transit routes |
 | **C08** | Tight Close-Up (Two-Depth Frame) | Tax figures + Mami tea entrance | **Left-Center Foreground** (Close-up) | Framed in kitchen doorway with | Cyan "TAX BENEFITS" HUD glowing left-foreground |
+| **C09** | Medium / Reaction Cuts | Ribbon habit + Kuroi backs pitch | Left / Table edge | Serving tea around the table | Tax slide still active |
+| **C10** | Multi-Cut Comedy Beat | Purse, Yuma cake shout & Kyubey | Left / Table edge | Stepping back with tray | Kyubey stands up; off-room Yuma shout |
+| **C11** | Medium $\rightarrow$ Blackout | Black screen & Homura sits | Sits at cushion | Holds near kitchen/dining edge | Projector powers down to black |
+| **C12A** | Medium Standing (Room 2 $\rightarrow$ 1) | Kyouko stands & calls the vote | Seated | Seated / watching | Kyouko steps to sliding-door threshold |
+| **C12B** | Table Reaction Montage | Rolling consensus from signers | Seated | Seated | Kuroi, Yasuhiro, Tanaka & group agree |
+| **C13** | Two-Beat Medium / Overhead | Charter sheets & name critique | TV top $\rightarrow$ Table | Watching | Printed charter sheets; Takara thumbs pages |
+| **C14** | Quiet Close/Medium Hold | Mami's internal reflection | Seated | Foreground/midground hold | Teacup in hand; quiet hindsight VO |
 
 ---
 
@@ -96,3 +104,83 @@
   * **Mami**: "Akemi-san, is this really the time to bring this up? I mean, these girls traveled all this way to discuss an alliance, and you're talking about founding a business."
 
 ---
+
+### Cut C09 — Ribbon Habit & Kuroi's Backing
+* **Camera & Framing:** Tight medium on Homura $\rightarrow$ medium on Kuroi $\rightarrow$ brief sweep across the signers.
+* **Action & Blocking:**
+  * **Homura:** Pouts slightly and nervously toys with her red head ribbon.
+  * **Kuroi:** Speaks up brashly in support of the financial upside, prompting thoughtful nods from the others as Mami finishes setting down tea.
+* **Audio / SFX:** Subtle fabric brush; low affirmative murmur.
+* **Dialogue:**
+  * **Homura:** *"Look, I know it's a bit far-fetched, but I really think it could work."*
+  * **Kuroi:** *"Well, I think it's a good idea. And let's face it. We could all use money."*
+
+---
+
+### Cut C10 — Purse, Yuma's Cake Shout & Kyubey Stands
+* **Camera & Framing:** Multi-cut reaction sequence: medium on Yasuhiro $\rightarrow$ glance toward Room 2 $\rightarrow$ low/eye-level cut to Kyubey.
+* **Action & Blocking:**
+  * **Yasuhiro:** Eyes the projected revenue figures wistfully.
+  * **Yuma (O.S. / Room 2):** Shouts enthusiastically from the bedroom upon hearing talk of money and treats.
+  * **Kyubey:** Stands up on all fours for the first time, startling several girls around the table; everyone freezes in silence until Homura clears her throat.
+* **Audio / SFX:** Energetic shout from Room 2; soft paw rustle; sharp throat-clear.
+* **Dialogue:**
+  * **Yasuhiro:** *"And just look what kind of money we're talking about! If those numbers are right, I could finally buy myself that purse I've always wanted."*
+  * **Yuma (O.S.):** *"And I want cake!"*
+  * **Kyubey (Telepathy):** *"It is a logically sound idea, though success would depend on the implementation. We are intrigued at the concept."*
+  * **Homura:** *(clears throat)*
+
+---
+
+### Cut C11 — Black Screen & Seat Drop
+* **Camera & Framing:** Medium on Homura leaning forward $\rightarrow$ hard cut to black projection $\rightarrow$ medium-wide tilt down as she sits.
+* **Action & Blocking:**
+  * **Homura:** Looking both vindicated and slightly embarrassed, leans forward to wrap up, waves her hand to shut off the projector into a black screen, and lowers herself onto a floor cushion.
+* **Audio / SFX:** Projector power-down chime; tatami cushion settle.
+* **Dialogue:**
+  * **Homura:** *"Anyways, it doesn't have to be this idea. It can be anything. Thank you."*
+
+---
+
+### Cut C12A — Kyouko Calls the Vote (Ultimatum)
+* **Camera & Framing:** Low-ish medium standing shot of Kyouko at the Room 2 threshold surveying the living room, with a slow push-in.
+* **Action & Blocking:**
+  * **Kyouko:** Rises to her feet from beside Yuma, brushing past Homura's business tangents to force an immediate decision before the out-of-town leaders head home.
+* **Audio / SFX:** Tatami rustle; sudden quiet across the room.
+* **Dialogue:**
+  * **Kyouko:** *"Look, I'm tired of having to work alone. Nevermind Homura's crazy schemes; we've blown two days talking about this! It's almost time for you to be heading home, so this is it: Are you in or are you out?"*
+
+---
+
+### Cut C12B — Rolling Consensus
+* **Camera & Framing:** Rhythmic medium reaction cuts / whip-pans around the coffee table.
+* **Action & Blocking:**
+  * **Signers:** The five representatives glance at one another before committing in rapid succession—Kuroi first, followed by Yasuhiro, Tanaka, Rika, and Takara.
+* **Audio / SFX:** Crisp overlapping confirmations; subtle collective exhale.
+* **Dialogue:**
+  * **Kuroi:** *"I'm in. Was there any doubt? I'm amazed how well we got it to work. I'll sign, and I think my group would agree."*
+  * **Yasuhiro:** *"I second that."*
+  * **Tanaka:** *"If we weren't interested, I wouldn't have come."*
+  * **Rika & Takara:** *(Chime their agreement)*
+
+---
+
+### Cut C13 — Charter Sheets & Name Critique
+* **Camera & Framing:** Two-beat medium: Homura grabbing papers from atop the CRT TV $\rightarrow$ 3/4 table-top framing on Takara thumbing through the pages.
+* **Action & Blocking:**
+  * **Homura:** Steps over to the CRT TV stand, grabs the printed stack of agreement sheets, and places them onto the coffee table in front of the signers.
+  * **Takara:** Thumbs through the cover sheet with a deadpan critique of the organization's title.
+* **Audio / SFX:** Paper stack thud on wood; rapid page flips.
+* **Dialogue:**
+  * **Homura:** *"In that case, let's get what we agreed to signed and in writing."*
+  * **Takara:** *"Mahou Shoujo Youkai. What a bland name."*
+
+---
+
+### Cut C14 — Mami's Internal Reflection
+* **Camera & Framing:** Quiet medium/close hold on Mami in the foreground/midground with the five signers signing the charter around the table in soft background depth.
+* **Action & Blocking:**
+  * **Mami:** Holds her teacup calmly, watching the improvised alliance sign on the dotted line as her internal reflection closes the sequence.
+* **Audio / SFX:** Soft teacup clink; gentle room-tone decay.
+* **Dialogue:**
+  * **Mami (Internal / V.O.):** *"It's amazing every time I think about it. We really didn't have a clue what we were doing."*

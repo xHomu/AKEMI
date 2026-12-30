@@ -24,31 +24,39 @@ https://share.gemini.google/D8kioPSFxNoh
 
 Cut C05
 
+Lock Camera in place.
+
 Homura changed slides and continued talking, walking towards the left side of the room. This slide listed the reasons why a magical girl can't get a job, with accompanying humorous illustrations. The slide slowly rotates so it's visible to the whole audience.
 
 "The primary thing stopping us from getting real jobs is the constant emergencies we can't explain to anyone," Homura said, stretching out her hand to point at the slide. "It's one thing ditching school—it's another ditching a job."
 
-She looked around the room, and the new girls all nodded. 
 
-Mami in the background to the left, cutting slices of cake at the kitchen table to put on a serving tray.
 
 ----
 
 Cut C06
 
+Lock Camera in place. Animate this keyframe as C06. Do not invent new characters and maintain cake continuity.
+
+Mami arrives with a tray of sliced cake, to much fanfare from the guests around the table, Mami serves a slice to each girl at the table.
+
 "But with the new cooperation plan, we can start our own business?" said the girl with twin ponytails, Tanaka.
 
-"Exactly," Homura said, pointing. "And I have a better idea than a snack stand."
+"Exactly," said Homura in the back, pointing. "And I have a better idea than a snack stand." Homura begins to walk toward the left. On her first step, an errand squick is heard, as if she stepped on a squeeze toy.
+
 
 ---
 
 Cut C07
+
+The girls around the table take polite bites of the cake slices set in front of them, relishing each bite. Mami is back in the kitchen prepping tea.
 
 Homura changed slides, and the new slide said "Delivery & Errands" at the top.
 
 "In the course of our patrols, We can get around the city faster than anyone." Homura said. "It should be more than possible to make money delivering packages, or running errands."
 
 The girls around the table looked at her dubiously.
+
 
 ---
 
@@ -66,11 +74,14 @@ Mami enters with a tray of tea from the kitchen,
 
 Cut C11
 
- Embarrased, Homura said, She toyed with the ribbon on her head, a nervous habit of hers. "It doesn't have to be this idea," she said, leaning forward again. "It can be anything.  Thank you."
+Mami sit down at the end of the table with a tray of seven cups of hot tea, replacing the now empty plates before each girl with hot tea.
 
-Homura waved her hand, and the slideshow ended in a black screen.
+"Anyways, it doesn't have to be this idea." Homura said a little embarrased,  She toyed with the ribbon on her head, a nervous habit of hers. 
 
-She moved to sit down.
+"It can be anything." she said. "Thank you."
+
+Homura waved her hand, and the slideshow ended in a black screen. Homura sat herself at the empty seat by Tanaka.
+
 
 ---
 
@@ -78,7 +89,7 @@ Cut C12
 
 Kyouko got up to her feet, looking at the others.
 
-"Look, I'm tired of having to work alone," Kyouko said. "Nevermind Homura's crazy schemes; we've blown two days talking about this! It's almost time for you to be heading home, so this is it: Are you in or are you out?"
+"Look, I'm tired of having to work alone," Kyouko said. "Nevermind Homura's crazy schemes; Are you in or are you out?"
 
 ---
 
@@ -86,7 +97,7 @@ Cut C12
 
 The girls looked at each other.
 
-"I'm in," Kuroi said. "Was there any doubt? I'm amazed how well we got it to work. I'll sign, and I think my group would agree."
+"I'm in," Kuroi said. "I'll sign, and I think my group would agree."
 
 "I second that," Yasuhiro said.
 
@@ -98,7 +109,7 @@ The remaining two also chimed their agreement.
 
 Cut C13
 
-"In that case," Homura began, grabbing several sheets of paper from on top of the TV, "let's get we agreed to signed and in writing."
+"In that case," Homura began, passing out sheets of paper before each girl, "let's get we agreed to signed and in writing."
 
 She placed them on the coffee table in front of them.
 
@@ -107,5 +118,7 @@ She placed them on the coffee table in front of them.
 ---
 
 Cut C14
+
+an overhead view of the girls signing their own copy of the MSY founding document. Even Yuma was sprawling on the ground signing her own copy.
 
 "It's amazing every time I think about it," Mami thought. "We really didn't have a clue what we were doing."
