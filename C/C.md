@@ -73,23 +73,20 @@ Mami enters with a tray of tea from the kitchen,
 
 ---
 
-Cut C11
+Cut C10
 
 Mami sit down at the end of the table with a tray of seven cups of hot tea, replacing the now empty plates before each girl with hot tea.
 
-"Anyways, it doesn't have to be this idea." Homura said a little embarrased,  She toyed with the ribbon on her head, a nervous habit of hers. 
+"Anyways, it doesn't have to be this idea." Homura said a little embarrassed,  She toyed with the ribbon on her head, a nervous habit of hers. 
 
-Homura waved her hand, and the slideshow ended in a black screen. 
-
-"It can be anything." she said. "Thank you."
-
+"It can be anything." she said as she turns around to face right, waving her hand to dismiss the slideshow offscreen. A beep in acknowlegment. "Thank you."
 
 
 ---
 
-Cut C12
+Cut C11
 
-Kyouko got up to her feet, looking at the others.
+Kyouko, at her feet to the right, sizes up the room then focused at the guests around the table.
 
 "Look, I'm tired of having to work alone," Kyouko said. "Nevermind Homura's crazy schemes; Are you in or are you out?"
 
@@ -97,13 +94,13 @@ Kyouko got up to her feet, looking at the others.
 
 Cut C12
 
-The girls looked at each other.
+The girls around the table looked at each other.
 
-"I'm in," Kuroi said. "I'll sign, and I think my group would agree."
+"I'm in," Kuroi, seated at the back left said. "I'll sign, and I think my group would agree."
 
-"I second that," Yasuhiro said.
+"I second that," Yasuhiro, seated at the front right said.
 
-"If we weren't interested, I wouldn't have come," Tanaka said.
+"If we weren't interested, I wouldn't have come," Tanaka seated by the center foreground said.
 
 The remaining two also chimed their agreement.
 
@@ -111,11 +108,11 @@ The remaining two also chimed their agreement.
 
 Cut C13
 
-"In that case," Homura began, passing out sheets of paper before each girl, "let's get we agreed to signed and in writing."
+"In that case, let's get it in writing." Homura took a pile of paperwork with headers MAHOU SHOUJO YOUKAI from offscreen behind her.
 
-She placed them on the coffee table in front of them.
+Homura proceed to hand out a copy to each girl at the table.
 
-"Mahou Shoujo Youkai, What a bland name," the girl with cropped hair, Takara, said, thumbing through the documents. 
+"Mahou Shoujo Youkai, What a bland name," the girl with cropped hair seated in the back right, Takara, said, thumbing through the documents. 
 
 ---
 
