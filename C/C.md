@@ -42,9 +42,9 @@ Mami walks in with a tray of sliced cake to applauses from the guests around the
 
 "But with the new cooperation plan, we can start our own business!" said the girl sitting on the left foreground, Rika.
 
-With elegant, practiced care, Mami takes a sliced cake from the tray to serve the girl at table, Kana. 
+Mami begins to serves cake slices to each girl at the table as the camera zooms into a close up for Homura in the back. "Exactly," Homura said, her hand raised pointing up.
 
-A squeeze-toy squeak is heard.  "Exactly," Homura said in back. Camera zoom into a close up of Homura as she takes slow, measured steps to the left, hand raised pointing up, "But I have a better idea than a snack stand."  
+A squeeze-toy squeak is heard.  Homura takes slow, measured steps to the left, "But I have a better idea than a snack stand."  
 
 ---
 
@@ -121,6 +121,6 @@ She placed them on the coffee table in front of them.
 
 Cut C14
 
-an overhead view of the girls signing their own copy of the MSY founding document. Even Yuma was sprawling on the ground signing her own copy, with help from Kyouko.
+an overhead view of the girls signing their copy of the MSY founding document. The guests seated at the living room table in their original position. Homura and Mami signing at the kitchen table. Even Yuma was sprawling on the ground signing her own copy, with help from Kyouko, neglicting her own.
 
 "It's amazing every time I think about it," Mami thought. "We really didn't have a clue what we were doing."
