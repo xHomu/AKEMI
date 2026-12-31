@@ -36,14 +36,15 @@ Homura changed slides and continued talking, walking towards the left side of th
 
 Cut C06
 
-Lock Camera in place. Animate this keyframe as C06. Do not invent new characters and maintain cake continuity.
+Animate from this keyframe 
 
-Mami arrives with a tray of sliced cake, to much fanfare from the guests around the table, Mami serves a slice to each girl at the table.
+Mami walks in with a tray of sliced cake to applauses from the guests around the table.
 
-"But with the new cooperation plan, we can start our own business?" said the girl with twin ponytails, Tanaka.
+"But with the new cooperation plan, we can start our own business!" said the girl sitting on the left foreground, Rika.
 
-"Exactly," said Homura in the back, pointing. "And I have a better idea than a snack stand." Homura begins to walk toward the left. On her first step, an errand squick is heard, as if she stepped on a squeeze toy.
+With elegant, practiced care, Mami takes a sliced cake from the tray to serve the girl at table, Kana. 
 
+A squeeze-toy squeak is heard.  "Exactly," Homura said in back. Camera zoom into a close up of Homura as she takes slow, measured steps to the left, hand raised pointing up, "But I have a better idea than a snack stand."  
 
 ---
 
@@ -78,9 +79,10 @@ Mami sit down at the end of the table with a tray of seven cups of hot tea, repl
 
 "Anyways, it doesn't have to be this idea." Homura said a little embarrased,  She toyed with the ribbon on her head, a nervous habit of hers. 
 
+Homura waved her hand, and the slideshow ended in a black screen. 
+
 "It can be anything." she said. "Thank you."
 
-Homura waved her hand, and the slideshow ended in a black screen. Homura sat herself at the empty seat by Tanaka.
 
 
 ---
@@ -119,6 +121,6 @@ She placed them on the coffee table in front of them.
 
 Cut C14
 
-an overhead view of the girls signing their own copy of the MSY founding document. Even Yuma was sprawling on the ground signing her own copy.
+an overhead view of the girls signing their own copy of the MSY founding document. Even Yuma was sprawling on the ground signing her own copy, with help from Kyouko.
 
 "It's amazing every time I think about it," Mami thought. "We really didn't have a clue what we were doing."
