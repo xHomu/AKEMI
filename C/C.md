@@ -42,7 +42,7 @@ Mami walks in with a tray of sliced cake to applauses from the guests around the
 
 "But with the new cooperation plan, we can start our own business!" said the girl sitting on the left foreground, Rika.
 
-Mami begins to serves cake slices to each girl at the table as the camera zooms into a close up for Homura in the back. "Exactly," Homura said, her hand raised pointing up.
+"Exactly," Homura said in the back, her hand raised pointing up. Mami serves cake slices to the guests as the camera zooms into a close up of Homura. 
 
 A squeeze-toy squeak is heard.  Homura takes slow, measured steps to the left, "But I have a better idea than a snack stand."  
 
