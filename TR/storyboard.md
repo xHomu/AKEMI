@@ -1,4 +1,4 @@
-TR01A
+TR01
 
 Kyouko: Our rookie just charged straight in again!
 
@@ -6,7 +6,7 @@ Mami: Homura, go after her and keep her near your aura!
 
 Homura: Okay!
 
-TR01B
+TR02
 
 Majuu floatingly bobs and weaves. They do not attack directly, but instead fires lasers from their head crowns. The Majuu out front fires a laser from their cube, which Sayaka deflects with her sword, hitting another to the side, dissolving it.  Another fires from the side, then another. Sayaka valiantly fend off one beam after another, but taking damage. She grimaces with each hit. Her lips closed and do not move.
 
@@ -23,7 +23,7 @@ The Majuu gliding in circles around Sayaka.  The front row clockwise, the back c
 
 
 
-TR01C
+TR03
 
 Kyouko holding up a collapsed, battlescarred Sayaka, hugging her close. 
 
@@ -36,6 +36,14 @@ Sayaka Miki's silhouette fractures and dissolves into pale vapor and drifting as
 TR04
 
 2.39:1 widescreen anime motion sequence, muted overcast mist and painterly cel-shading. Slow crane-in through suspended rain and fog as Sayaka's translucent spirit smiles and meets a heavily faded, unrecognizable white-misted apparition whose eyes are hidden behind hair/fog and whose dress dissolves into vapor. Homura stands in quiet restraint ("I did as you asked.") while Mami and Kyouko remain locked in distant static. No text or subtitles.
+
+Animate the following,
+
+The world is completely still, with a slight gray tint. No rain drops, a distant static.
+
+Sayaka begins to shimmer in white light as the Goddess approaches her. Sayaka turns translucent, and finally dissolves into vapor.
+
+Homura cries out, barely restrained, "I did as you asked!"
 
 
 

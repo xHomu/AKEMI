@@ -86,13 +86,13 @@ Mami sit down at the end of the table with a tray of seven cups of hot tea, repl
 
 Cut C11
 
-Kyouko, at her feet to the right, sizes up the room then focused at the guests around the table.
+Kyouko, standing to the right, glances at Homura before turning to face the sitting guests around the table.
 
-"Look, I'm tired of having to work alone," Kyouko said. "Nevermind Homura's crazy schemes; Are you in or are you out?"
+"Look, I'm tired of having to work alone! It's high time we worked together for a change." Kyouko said, pause to scan each guests as they made up their minds. "Are you in or are you out?"
 
 ---
 
-Cut C12
+Cut C12 https://share.gemini.google/tc6aKo5Mg75x
 
 The girls around the table looked at each other.
 
@@ -102,22 +102,25 @@ The girls around the table looked at each other.
 
 "If we weren't interested, I wouldn't have come," Tanaka seated by the center foreground said.
 
-The remaining two also chimed their agreement.
+The remaining two also nod in their agreement.
 
 ---
 
 Cut C13
 
-"In that case, let's get it in writing." Homura took a pile of paperwork with headers MAHOU SHOUJO YOUKAI from offscreen behind her.
+"In that case, let's get it in writing." Homura in the back left holding paperwork with MAHOU SHOUJO YOUKAI header in hand, with a faint smile handing a copy to Kuroi, the girl closest to her.
 
-Homura proceed to hand out a copy to each girl at the table.
+"Mahou Shoujo Youkai, What a bland name," the girl with cropped hair seated in the back, Takara grumbled, thumbing through the documents. 
 
-"Mahou Shoujo Youkai, What a bland name," the girl with cropped hair seated in the back right, Takara, said, thumbing through the documents. 
+Homura slowly pace around the table, handing out pens to each girl.
 
+To the right, Kyouko kneels down to high five and secret handshake with Yuma.
+
+ 
 ---
 
 Cut C14
 
-an overhead view of the girls signing their copy of the MSY founding document. The guests seated at the living room table in their original position. Homura and Mami signing at the kitchen table. Even Yuma was sprawling on the ground signing her own copy, with help from Kyouko, neglicting her own.
+The camera circles over an overhead view of the girls signing their copy of the MSY founding document. The guests seated at the living room table in their original position. Homura and Mami signing at the kitchen table. Even Yuma was sprawling on the ground signing her own copy, with help from Kyouko, neglicting her own.
 
-"It's amazing every time I think about it," Mami thought. "We really didn't have a clue what we were doing."
+"It's amazing every time I think about it," Mami thought in a voiceover, "We really didn't have a clue what we were doing."
