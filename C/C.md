@@ -75,11 +75,12 @@ Mami enters with a tray of tea from the kitchen,
 
 Cut C10
 
-Mami sit down at the end of the table with a tray of seven cups of hot tea, replacing the now empty plates before each girl with hot tea.
 
-"Anyways, it doesn't have to be this idea." Homura said a little embarrassed,  She toyed with the ribbon on her head, a nervous habit of hers. 
+"Anyways, it doesn't have to be this idea." Homura said a little embarrassed,  
 
-"It can be anything." she said as she turns around to face right, waving her hand to dismiss the slideshow offscreen. A beep in acknowlegment. "Thank you."
+"It can be anything." She nervously fiddles with the ribbon on her head, a habit of hers. 
+
+A deep breath, Homura turns around to face her audience with renewed confidence, "Anything, so we can stop robbing ATMs." Facing right, she waves her hand to dimiss the slideshow offscreen. A beep in acknowledgement. "Thank you."
 
 
 ---
