@@ -26,7 +26,7 @@ Cut C05
 
 Lock Camera in place.
 
-Homura changed slides and continued talking, walking towards the left side of the room. This slide listed the reasons why a magical girl can't get a job, with accompanying humorous illustrations. The slide slowly rotates so it's visible to the whole audience.
+Homura changed slides and continued. This slide listed the reasons why a magical girl can't get a job, with accompanying humorous illustrations. The slide slowly rotates clockwise so it's visible to the whole audience.
 
 "The primary thing stopping us from getting real jobs is the constant emergencies we can't explain to anyone," Homura said, stretching out her hand to point at the slide. "It's one thing ditching school—it's another ditching a job."
 
@@ -76,11 +76,11 @@ Mami enters with a tray of tea from the kitchen,
 Cut C10
 
 
-"Anyways, it doesn't have to be this idea." Homura said a little embarrassed,  
+"Anyways, it doesn't have to be this idea." Homura said with a slight embarrassment.
 
-"It can be anything." She nervously fiddles with the ribbon on her head, a habit of hers. 
+"It can be anything." She lightly touches the ribbon on her head, a nervous habit of hers. 
 
-A deep breath, Homura turns around to face her audience with renewed confidence, "Anything, so we can stop robbing ATMs." Facing right, she waves her hand to dimiss the slideshow offscreen. A beep in acknowledgement. "Thank you."
+A deep breath, Homura turns around to the right, facing her audience with renewed confidence, "Anything, so we can stop robbing ATMs." She waves her hand to dimiss the hologram offscreen. A beep in acknowledgement. "Thank you." Still facing right, Homura makes a small bow.
 
 
 ---
