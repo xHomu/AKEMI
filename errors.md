@@ -4,7 +4,6 @@ BR05 wrong enemy design
 C02 notebook garbled text 
 C06 duped cake
 C10 Homura doesn't have ribbon on her right.
-C12 Chinami glasses, wrong speaker
 C13 pens
 C15 transition
 MSY02 podium, red ribbon
