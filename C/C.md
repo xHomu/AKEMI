@@ -73,7 +73,7 @@ Mami enters with a tray of tea from the kitchen,
 
 ---
 
-Cut C10 https://share.gemini.google/g4Zn2SWGttqD
+Cut C10 https://share.gemini.google/yOKrmkNoZddz
 
 
 "Anyways, it doesn't have to be this idea." Homura said with a slight embarrassment.
