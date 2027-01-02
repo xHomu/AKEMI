@@ -2,9 +2,9 @@ A05 six muses, should be seven
 A07B redo
 BR05 wrong enemy design
 C02 notebook garbled text 
-C05 remove (Witches / Wraiths) line
 C06 duped cake
-C12 Chinami glasses, wrong character
+C10 Homura doesn't have ribbon on her right.
+C12 Chinami glasses, wrong speaker
 C13 pens
 C15 transition
 MSY02 podium, red ribbon

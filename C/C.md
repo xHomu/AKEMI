@@ -22,11 +22,11 @@ https://share.gemini.google/D8kioPSFxNoh
 
 ----
 
-Cut C05
+Cut C05 https://share.gemini.google/tzmzU83frDmt
 
 Lock Camera in place.
 
-Homura changed slides and continued. This slide listed the reasons why a magical girl can't get a job, with accompanying humorous illustrations. The slide slowly rotates clockwise so it's visible to the whole audience.
+Homura changed slides and continued, taking a step forward. This slide listed the reasons why a magical girl can't get a job, with accompanying humorous illustrations. The slide slowly rotates clockwise so it's visible to the whole audience.
 
 "The primary thing stopping us from getting real jobs is the constant emergencies we can't explain to anyone," Homura said, stretching out her hand to point at the slide. "It's one thing ditching school—it's another ditching a job."
 
@@ -73,7 +73,7 @@ Mami enters with a tray of tea from the kitchen,
 
 ---
 
-Cut C10
+Cut C10 https://share.gemini.google/g4Zn2SWGttqD
 
 
 "Anyways, it doesn't have to be this idea." Homura said with a slight embarrassment.
